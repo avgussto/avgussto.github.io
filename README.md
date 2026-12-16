@@ -30,7 +30,7 @@ site/
 ├── assets/js/casos.js         blocos interativos “Entenda em 30 segundos” (LoL, Heartly, RAG)
 ├── assets/js/site.js          barra de navegação e entrada suave dos blocos
 ├── assets/img/projetos/*.png  imagens 1280×640 (geradas por ../imagens/gerar.py): prévia do link de cada caso
-├── assets/img/og.png          prévia da home ao compartilhar o link (foto do Hero: ../imagens/og.py)
+├── assets/img/og.jpg          prévia da home ao compartilhar o link (foto do Hero: ../imagens/og.py)
 ├── .nojekyll                  diz ao GitHub Pages para servir os arquivos como estão
 └── .gitignore                 deixa o DECISOES.md fora do repositório público
 ```
