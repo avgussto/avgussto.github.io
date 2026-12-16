@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-lang="pt"
+  data-title-pt="Heartly — risco cardíaco · Sergio Augusto"
+  data-title-en="Heartly — heart disease risk · Sergio Augusto"
+  data-desc-pt="Um modelo que estima o risco de doença cardíaca a partir de dados clínicos, pensado como apoio à triagem: o pior erro é deixar passar quem está em risco."
+  data-desc-en="A model that estimates heart disease risk from clinical data, built to support triage: the worst mistake is missing someone at risk.">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Heartly — risco cardíaco · Sergio Augusto</title>
+  <meta name="description" content="Um modelo que estima o risco de doença cardíaca a partir de dados clínicos, pensado como apoio à triagem: o pior erro é deixar passar quem está em risco.">
+  <meta name="theme-color" content="#141414">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Heartly — risco cardíaco · Sergio Augusto">
+  <meta property="og:description" content="Um modelo que estima o risco de doença cardíaca a partir de dados clínicos, pensado como apoio à triagem: o pior erro é deixar passar quem está em risco.">
+  <meta property="og:url" content="https://avgussto.github.io/projetos/heartly.html">
+  <meta property="og:image" content="https://avgussto.github.io/assets/img/projetos/heartly.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/img/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css?v=66">
+  <script src="../assets/js/lang.js?v=62"></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="nav__logo" href="../index.html" aria-label="Início">
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 34 34" width="34" height="34"><rect x=".5" y=".5" width="33" height="33" rx="7"/><text x="7.64" y="23.91">S</text><circle cx="23.86" cy="21.41" r="2.5"/></svg></span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="../index.html#trabalho"><span data-l="pt">Trabalho</span><span data-l="en">Work</span></a></li>
+      <li><a href="../index.html#sobre"><span data-l="pt">Sobre</span><span data-l="en">About</span></a></li>
+      <li><a href="../index.html#projetos"><span data-l="pt">Projetos</span><span data-l="en">Projects</span></a></li>
+    </ul>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-set-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="case-hero">
+    <a class="link-mono back" href="../index.html#projetos">← <span data-l="pt">Todos os projetos</span><span data-l="en">All projects</span></a>
+    <div class="hud hud--accent"><span data-l="pt">Caso</span><span data-l="en">Case</span> 02 · <span data-l="pt">Machine learning · Saúde</span><span data-l="en">Machine learning · Health</span></div>
+    <h1><span data-l="pt">Heartly — risco cardíaco</span><span data-l="en">Heartly — heart disease risk</span></h1>
+    <p class="lead"><span data-l="pt">Um modelo que estima o risco de doença cardíaca a partir de dados clínicos, pensado como apoio à triagem: o pior erro é deixar passar quem está em risco.</span><span data-l="en">A model that estimates heart disease risk from clinical data, built to support triage: the worst mistake is missing someone at risk.</span></p>
+    <dl class="case-meta"><div><dt><span data-l="pt">Contexto</span><span data-l="en">Context</span></dt><dd><span data-l="pt">EBAC</span><span data-l="en">EBAC</span></dd></div><div><dt><span data-l="pt">Quando</span><span data-l="en">When</span></dt><dd><span data-l="pt">out/2025 – jan/2026</span><span data-l="en">Oct 2025 – Jan 2026</span></dd></div><div><dt><span data-l="pt">ROC-AUC</span><span data-l="en">ROC-AUC</span></dt><dd><span data-l="pt">0,93</span><span data-l="en">0.93</span></dd></div><div><dt><span data-l="pt">Recall</span><span data-l="en">Recall</span></dt><dd class="big"><span data-l="pt">84%</span><span data-l="en">84%</span></dd></div></dl>
+    <div class="case-links"><a class="btn btn--primary" href="https://github.com/avgussto/ebac-ciencia-de-dados/tree/main/projeto-semantix-ia" target="_blank" rel="noopener"><span data-l="pt">Repositório no GitHub ↗</span><span data-l="en">GitHub repository ↗</span></a><a class="btn btn--ghost" href="https://heartly-y6hj.onrender.com" target="_blank" rel="noopener"><span data-l="pt">Testar a demo ↗</span><span data-l="en">Try the demo ↗</span></a><span class="note"><span data-l="pt">A demo fica num servidor gratuito: pode levar ~1 min para acordar.</span><span data-l="en">The demo runs on a free server: it may take ~1 min to wake up.</span></span></div>
+  </section>
+
+  <section class="explain">
+    <div class="explain__head">
+      <span class="hud hud--accent"><span data-l="pt">Entenda em 30 segundos</span><span data-l="en">Get it in 30 seconds</span></span>
+      <span class="badge-ill"><span data-l="pt">ilustração</span><span data-l="en">illustration</span></span>
+    </div>
+    <h2><span data-l="pt">O dilema do alarme</span><span data-l="en">The alarm dilemma</span></h2>
+    <p><span data-l="pt">Cada círculo é um paciente fictício. Os de contorno amarelo têm a doença. Deixe o alarme mais sensível e veja o que acontece com os casos detectados e com os alarmes falsos.</span><span data-l="en">Each circle is a fictitious patient. Yellow-outlined ones have the disease. Make the alarm more sensitive and watch what happens to detected cases and false alarms.</span></p>
+    <div class="play" data-widget="heartly">
+  <div>
+    <div class="play__readout">0/20</div>
+    <div class="play__sub"><span data-l="pt">doentes detectados</span><span data-l="en">sick patients detected</span></div>
+    <input class="range" type="range" min="5" max="95" value="35" aria-label="Sensibilidade do alarme / Alarm sensitivity">
+    <div class="range-labels"><span><span data-l="pt">alarme rigoroso</span><span data-l="en">strict alarm</span></span><span><span data-l="pt">alarme sensível</span><span data-l="en">sensitive alarm</span></span></div>
+    <div class="counts">
+      <div><b data-c="det" style="color:var(--accent)">0</b><span><span data-l="pt">doentes encontrados</span><span data-l="en">sick patients found</span></span></div>
+      <div><b data-c="fal">0</b><span><span data-l="pt">alarmes falsos</span><span data-l="en">false alarms</span></span></div>
+    </div>
+  </div>
+  <div>
+    <svg viewBox="0 0 240 240" role="img" aria-label="100 pacientes fictícios"><g class="pacientes"></g></svg>
+    <div class="legend">
+      <span><i style="background:#F9D949"></i><span data-l="pt">doente, alarme tocou</span><span data-l="en">sick, alarm on</span></span>
+      <span><i style="border:2px solid #F9D949"></i><span data-l="pt">doente, passou despercebido</span><span data-l="en">sick, missed</span></span>
+      <span><i style="background:#F6FFFC"></i><span data-l="pt">alarme falso</span><span data-l="en">false alarm</span></span>
+    </div>
+  </div>
+</div>
+  </section>
+
+  <section class="case-body">
+    <h2><span data-l="pt">O problema</span><span data-l="en">The problem</span></h2>
+    <div class="txt"><p data-l="pt">Na triagem, cada caso de risco que passa despercebido custa caro. Um modelo “com boa acurácia” pode acertar quase todos os saudáveis e ainda assim deixar escapar quem precisa de atenção. O objetivo era estimar o risco a partir de dados clínicos de 918 pacientes e medir, acima de tudo, <strong>quantos pacientes de risco o modelo deixa passar</strong>.</p><p data-l="en">In triage, every missed at-risk case is costly. A model with “good accuracy” can get nearly every healthy person right and still miss the people who need attention. The goal was to estimate risk from clinical data on 918 patients and to measure, above all, <strong>how many at-risk patients the model misses</strong>.</p></div>
+    <h2><span data-l="pt">O que eu fiz</span><span data-l="en">What I did</span></h2>
+    <div class="txt"><ul data-l="pt"><li>Limpeza, análise exploratória e seleção de variáveis em Python</li><li>Stacking: XGBoost, CatBoost e Random Forest combinados por uma regressão logística, com hiperparâmetros ajustados por busca aleatória</li><li>Dashboard no Power BI com o perfil dos pacientes, grupos de risco e as métricas do modelo</li><li>Aplicação web com Flask e JavaScript, publicada no Render, para testar o modelo</li></ul><ul data-l="en"><li>Data cleaning, exploratory analysis and feature selection in Python</li><li>Stacking: XGBoost, CatBoost and Random Forest combined by a logistic regression, with hyperparameters tuned by random search</li><li>Power BI dashboard with patient profiles, risk groups and model metrics</li><li>Web app with Flask and JavaScript, hosted on Render, to try the model</li></ul></div>
+    <h2><span data-l="pt">Resultado</span><span data-l="en">Result</span></h2>
+    <div class="txt"><div class="metrics"><div class="metric"><b><span data-l="pt">0,93</span><span data-l="en">0.93</span></b><span><span data-l="pt">ROC-AUC</span><span data-l="en">ROC-AUC</span></span></div><div class="metric"><b><span data-l="pt">84%</span><span data-l="en">84%</span></b><span><span data-l="pt">recall</span><span data-l="en">recall</span></span></div></div><p data-l="pt">No conjunto de teste (184 pacientes), o modelo separa bem quem tem e quem não tem a doença (ROC-AUC 0,93) e encontra 90 dos 107 doentes (recall de 84%).</p><p data-l="en">On the test set (184 patients), the model separates people with and without the disease well (ROC-AUC 0.93) and finds 90 of the 107 sick patients (84% recall).</p></div>
+    <h2><span data-l="pt">Conclusão</span><span data-l="en">Takeaway</span></h2>
+    <div class="txt"><p data-l="pt">Num problema de saúde, a métrica certa vem antes do modelo. Aqui o limiar ficou no padrão (50%), e o modelo ainda deixa passar 17 dos 107 doentes do teste. Baixar o limiar trocaria parte desses casos por alarmes falsos: é o ajuste que o foco em recall pede. É um projeto de estudo, não um produto clínico.</p><p data-l="en">In a health problem, the right metric comes before the model. Here the threshold stayed at the default (50%), and the model still misses 17 of the 107 sick patients in the test set. Lowering it would trade some of those misses for false alarms: that's the adjustment a recall focus calls for. This is a study project, not a clinical product.</p></div>
+  </section>
+
+  <nav class="case-nav" aria-label="Outros projetos / Other projects">
+    <a href="assistente-rag.html"><span class="hud">← <span data-l="pt">Anterior</span><span data-l="en">Previous</span></span><strong><span data-l="pt">Assistente RAG com avaliação</span><span data-l="en">RAG assistant with evaluation</span></strong></a>
+    <a href="league-of-legends.html"><span class="hud"><span data-l="pt">Próximo</span><span data-l="en">Next</span> →</span><strong><span data-l="pt">Quem vence no League of Legends?</span><span data-l="en">Who wins in League of Legends?</span></strong></a>
+  </nav>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer__big"><span data-l="pt">Vamos <span class="serif">conversar</span>?</span><span data-l="en">Let's <span class="serif">talk</span>.</span></p>
+    <div class="footer__links">
+      <a class="link-mono" href="mailto:amaralaugustosergio@gmail.com">E-mail ↗</a>
+      <a class="link-mono" href="https://www.linkedin.com/in/sergio-augusto-soares" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="link-mono" href="https://github.com/avgussto" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="link-mono" data-l="pt" href="../assets/cv/CV_Sergio_Augusto_Soares_PT.pdf" target="_blank" rel="noopener">CV ↗</a>
+      <a class="link-mono" data-l="en" href="../assets/cv/CV_Sergio_Augusto_Soares_EN.pdf" target="_blank" rel="noopener">CV ↗</a>
+    </div>
+    <div class="footer__base hud">
+      <span>© <span id="ano">2026</span> Sergio Augusto</span>
+      <a class="link-mono" href="../index.html"><span data-l="pt">Voltar ao início</span><span data-l="en">Back to home</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/casos.js?v=62"></script>
+<script src="../assets/js/site.js?v=62"></script>
+</body>
+</html>

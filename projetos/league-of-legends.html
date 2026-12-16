@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-lang="pt"
+  data-title-pt="Quem vence no League of Legends? · Sergio Augusto"
+  data-title-en="Who wins a League of Legends match? · Sergio Augusto"
+  data-desc-pt="Dá para prever quem vence uma partida olhando só os 10 primeiros minutos? Usei cerca de 9.900 partidas ranqueadas para responder."
+  data-desc-en="Can you predict who wins a match from the first 10 minutes alone? I used about 9,900 ranked matches to find out.">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quem vence no League of Legends? · Sergio Augusto</title>
+  <meta name="description" content="Dá para prever quem vence uma partida olhando só os 10 primeiros minutos? Usei cerca de 9.900 partidas ranqueadas para responder.">
+  <meta name="theme-color" content="#141414">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Quem vence no League of Legends? · Sergio Augusto">
+  <meta property="og:description" content="Dá para prever quem vence uma partida olhando só os 10 primeiros minutos? Usei cerca de 9.900 partidas ranqueadas para responder.">
+  <meta property="og:url" content="https://avgussto.github.io/projetos/league-of-legends.html">
+  <meta property="og:image" content="https://avgussto.github.io/assets/img/projetos/lol-machine-learning.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/img/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css?v=66">
+  <script src="../assets/js/lang.js?v=62"></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="nav__logo" href="../index.html" aria-label="Início">
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 34 34" width="34" height="34"><rect x=".5" y=".5" width="33" height="33" rx="7"/><text x="7.64" y="23.91">S</text><circle cx="23.86" cy="21.41" r="2.5"/></svg></span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="../index.html#trabalho"><span data-l="pt">Trabalho</span><span data-l="en">Work</span></a></li>
+      <li><a href="../index.html#sobre"><span data-l="pt">Sobre</span><span data-l="en">About</span></a></li>
+      <li><a href="../index.html#projetos"><span data-l="pt">Projetos</span><span data-l="en">Projects</span></a></li>
+    </ul>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-set-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="case-hero">
+    <a class="link-mono back" href="../index.html#projetos">← <span data-l="pt">Todos os projetos</span><span data-l="en">All projects</span></a>
+    <div class="hud hud--accent"><span data-l="pt">Caso</span><span data-l="en">Case</span> 03 · <span data-l="pt">Machine learning · Classificação</span><span data-l="en">Machine learning · Classification</span></div>
+    <h1><span data-l="pt">Quem vence no League of Legends?</span><span data-l="en">Who wins a League of Legends match?</span></h1>
+    <p class="lead"><span data-l="pt">Dá para prever quem vence uma partida olhando só os 10 primeiros minutos? Usei cerca de 9.900 partidas ranqueadas para responder.</span><span data-l="en">Can you predict who wins a match from the first 10 minutes alone? I used about 9,900 ranked matches to find out.</span></p>
+    <dl class="case-meta"><div><dt><span data-l="pt">Contexto</span><span data-l="en">Context</span></dt><dd><span data-l="pt">EBAC</span><span data-l="en">EBAC</span></dd></div><div><dt><span data-l="pt">Quando</span><span data-l="en">When</span></dt><dd><span data-l="pt">fev/2026</span><span data-l="en">Feb 2026</span></dd></div><div><dt><span data-l="pt">Partidas</span><span data-l="en">Matches</span></dt><dd><span data-l="pt">~9.900</span><span data-l="en">~9,900</span></dd></div><div><dt><span data-l="pt">ROC-AUC</span><span data-l="en">ROC-AUC</span></dt><dd class="big"><span data-l="pt">0,81</span><span data-l="en">0.81</span></dd></div></dl>
+    <div class="case-links"><a class="btn btn--primary" href="https://github.com/avgussto/lol-machine-learning" target="_blank" rel="noopener"><span data-l="pt">Repositório no GitHub ↗</span><span data-l="en">GitHub repository ↗</span></a></div>
+  </section>
+
+  <section class="explain">
+    <div class="explain__head">
+      <span class="hud hud--accent"><span data-l="pt">Entenda em 30 segundos</span><span data-l="en">Get it in 30 seconds</span></span>
+      <span class="badge-ill"><span data-l="pt">ilustração</span><span data-l="en">illustration</span></span>
+    </div>
+    <h2><span data-l="pt">Ouro aos 10 minutos × chance de vencer</span><span data-l="en">Gold at 10 minutes × chance of winning</span></h2>
+    <p><span data-l="pt">Arraste para mudar a vantagem de ouro de um time aos 10 minutos. A curva é ilustrativa: o modelo real combina várias variáveis.</span><span data-l="en">Drag to change one team's gold lead at 10 minutes. The curve is illustrative: the real model combines several variables.</span></p>
+    <div class="play" data-widget="lol">
+  <div>
+    <div class="play__readout">50%</div>
+    <div class="play__sub"></div>
+    <input class="range" type="range" min="-5000" max="5000" step="100" value="1500" aria-label="Diferença de ouro / Gold difference">
+    <div class="range-labels"><span><span data-l="pt">−5 mil</span><span data-l="en">−5k</span></span><span>0</span><span><span data-l="pt">+5 mil</span><span data-l="en">+5k</span></span></div>
+  </div>
+  <svg viewBox="0 0 480 250" aria-hidden="true">
+    <line x1="40" y1="220" x2="460" y2="220" stroke="#333333" stroke-width="2"/>
+    <line x1="40" y1="20" x2="40" y2="220" stroke="#333333" stroke-width="2"/>
+    <line x1="40" y1="120" x2="460" y2="120" stroke="#333333" stroke-dasharray="5 5"/>
+    <line x1="250" y1="20" x2="250" y2="220" stroke="#333333" stroke-dasharray="5 5"/>
+    <polyline class="curva" fill="none" stroke="#F9D949" stroke-width="4" stroke-linecap="round"/>
+    <line class="guia" x1="250" y1="120" x2="250" y2="220" stroke="#8F8F8F" stroke-dasharray="3 4"/>
+    <circle class="ponto" cx="250" cy="120" r="8" fill="#141414" stroke="#F6FFFC" stroke-width="3"/>
+    <text x="32" y="25" text-anchor="end" fill="#AEAEAE" font-size="13">100%</text>
+    <text x="32" y="124" text-anchor="end" fill="#AEAEAE" font-size="13">50%</text>
+    <text x="32" y="224" text-anchor="end" fill="#AEAEAE" font-size="13">0%</text>
+  </svg>
+</div>
+  </section>
+
+  <section class="case-body">
+    <h2><span data-l="pt">O problema</span><span data-l="en">The problem</span></h2>
+    <div class="txt"><p data-l="pt">Muita gente diz que uma partida de League of Legends “se decide no começo”. A pergunta era se os dados confirmam isso: com o que acontece até os 10 minutos, dá para prever o vencedor?</p><p data-l="en">Many players say a League of Legends match is “decided early”. The question was whether the data backs that up: with what happens in the first 10 minutes, can you predict the winner?</p></div>
+    <h2><span data-l="pt">O que eu fiz</span><span data-l="en">What I did</span></h2>
+    <div class="txt"><ul data-l="pt"><li>Limpeza dos dados (outliers e colunas redundantes), análise exploratória e testes de hipótese</li><li>Variáveis de vantagem entre os times: diferenças e proporções de ouro, experiência e farm, e diferença de objetivos</li><li>Modelo XGBoost para classificar o vencedor</li><li>Apresentação executiva para público não técnico</li></ul><ul data-l="en"><li>Data cleaning (outliers and redundant columns), exploratory analysis and hypothesis tests</li><li>Advantage features between teams: gold, experience and farm differences and ratios, plus objective difference</li><li>An XGBoost model to classify the winner</li><li>An executive presentation for a non-technical audience</li></ul></div>
+    <h2><span data-l="pt">Resultado</span><span data-l="en">Result</span></h2>
+    <div class="txt"><div class="metrics"><div class="metric"><b><span data-l="pt">0,81</span><span data-l="en">0.81</span></b><span><span data-l="pt">ROC-AUC</span><span data-l="en">ROC-AUC</span></span></div><div class="metric"><b><span data-l="pt">73%</span><span data-l="en">73%</span></b><span><span data-l="pt">acurácia</span><span data-l="en">accuracy</span></span></div></div><p data-l="pt">O modelo acerta o vencedor em cerca de 3 a cada 4 partidas usando só os 10 primeiros minutos. A ROC-AUC de 0,81 mede o quanto ele separa vitórias de derrotas: 0,5 seria chute, 1 seria perfeito.</p><p data-l="en">The model gets the winner right in roughly 3 out of 4 matches using only the first 10 minutes. The 0.81 ROC-AUC measures how well it separates wins from losses: 0.5 is a coin flip, 1 is perfect.</p></div>
+    <h2><span data-l="pt">Conclusão</span><span data-l="en">Takeaway</span></h2>
+    <div class="txt"><p data-l="pt">O começo da partida explica boa parte do resultado, mas não tudo: sem dados de draft (os campeões escolhidos) nem dos jogadores, a previsão tem um teto.</p><p data-l="en">The early game explains much of the outcome, but not all of it: without draft data (the champions picked) or player data, prediction hits a ceiling.</p></div>
+  </section>
+
+  <nav class="case-nav" aria-label="Outros projetos / Other projects">
+    <a href="heartly.html"><span class="hud">← <span data-l="pt">Anterior</span><span data-l="en">Previous</span></span><strong><span data-l="pt">Heartly — risco cardíaco</span><span data-l="en">Heartly — heart disease risk</span></strong></a>
+    <a href="faqe.html"><span class="hud"><span data-l="pt">Próximo</span><span data-l="en">Next</span> →</span><strong><span data-l="pt">FAQe — voz do cliente</span><span data-l="en">FAQe — voice of the customer</span></strong></a>
+  </nav>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer__big"><span data-l="pt">Vamos <span class="serif">conversar</span>?</span><span data-l="en">Let's <span class="serif">talk</span>.</span></p>
+    <div class="footer__links">
+      <a class="link-mono" href="mailto:amaralaugustosergio@gmail.com">E-mail ↗</a>
+      <a class="link-mono" href="https://www.linkedin.com/in/sergio-augusto-soares" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="link-mono" href="https://github.com/avgussto" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="link-mono" data-l="pt" href="../assets/cv/CV_Sergio_Augusto_Soares_PT.pdf" target="_blank" rel="noopener">CV ↗</a>
+      <a class="link-mono" data-l="en" href="../assets/cv/CV_Sergio_Augusto_Soares_EN.pdf" target="_blank" rel="noopener">CV ↗</a>
+    </div>
+    <div class="footer__base hud">
+      <span>© <span id="ano">2026</span> Sergio Augusto</span>
+      <a class="link-mono" href="../index.html"><span data-l="pt">Voltar ao início</span><span data-l="en">Back to home</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/casos.js?v=62"></script>
+<script src="../assets/js/site.js?v=62"></script>
+</body>
+</html>

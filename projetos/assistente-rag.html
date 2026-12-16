@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-lang="pt"
+  data-title-pt="Assistente RAG com avaliação · Sergio Augusto"
+  data-title-en="RAG assistant with evaluation · Sergio Augusto"
+  data-desc-pt="Um assistente que responde perguntas sobre uma linha de ônibus de uma cidade fictícia a partir dos documentos da prefeitura, mostra a fonte e não se confunde quando uma regra muda."
+  data-desc-en="An assistant that answers questions about a bus line in a fictional city from the city&#x27;s documents, shows its sources and isn&#x27;t tripped up when a rule changes.">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Assistente RAG com avaliação · Sergio Augusto</title>
+  <meta name="description" content="Um assistente que responde perguntas sobre uma linha de ônibus de uma cidade fictícia a partir dos documentos da prefeitura, mostra a fonte e não se confunde quando uma regra muda.">
+  <meta name="theme-color" content="#141414">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Assistente RAG com avaliação · Sergio Augusto">
+  <meta property="og:description" content="Um assistente que responde perguntas sobre uma linha de ônibus de uma cidade fictícia a partir dos documentos da prefeitura, mostra a fonte e não se confunde quando uma regra muda.">
+  <meta property="og:url" content="https://avgussto.github.io/projetos/assistente-rag.html">
+  <meta property="og:image" content="https://avgussto.github.io/assets/img/projetos/assistente-rag-mobilidade.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/img/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css?v=66">
+  <script src="../assets/js/lang.js?v=62"></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="nav__logo" href="../index.html" aria-label="Início">
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 34 34" width="34" height="34"><rect x=".5" y=".5" width="33" height="33" rx="7"/><text x="7.64" y="23.91">S</text><circle cx="23.86" cy="21.41" r="2.5"/></svg></span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="../index.html#trabalho"><span data-l="pt">Trabalho</span><span data-l="en">Work</span></a></li>
+      <li><a href="../index.html#sobre"><span data-l="pt">Sobre</span><span data-l="en">About</span></a></li>
+      <li><a href="../index.html#projetos"><span data-l="pt">Projetos</span><span data-l="en">Projects</span></a></li>
+    </ul>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-set-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="case-hero">
+    <a class="link-mono back" href="../index.html#projetos">← <span data-l="pt">Todos os projetos</span><span data-l="en">All projects</span></a>
+    <div class="hud hud--accent"><span data-l="pt">Caso</span><span data-l="en">Case</span> 01 · <span data-l="pt">LLMs · RAG · Avaliação</span><span data-l="en">LLMs · RAG · Evaluation</span></div>
+    <h1><span data-l="pt">Assistente RAG com avaliação</span><span data-l="en">RAG assistant with evaluation</span></h1>
+    <p class="lead"><span data-l="pt">Um assistente que responde perguntas sobre uma linha de ônibus de uma cidade fictícia a partir dos documentos da prefeitura, mostra a fonte e não se confunde quando uma regra muda.</span><span data-l="en">An assistant that answers questions about a bus line in a fictional city from the city's documents, shows its sources and isn't tripped up when a rule changes.</span></p>
+    <dl class="case-meta"><div><dt><span data-l="pt">Contexto</span><span data-l="en">Context</span></dt><dd><span data-l="pt">FIAP · Global Solution</span><span data-l="en">FIAP · Global Solution</span></dd></div><div><dt><span data-l="pt">Quando</span><span data-l="en">When</span></dt><dd><span data-l="pt">nov/2026</span><span data-l="en">Nov 2026</span></dd></div><div><dt><span data-l="pt">Equipe</span><span data-l="en">Team</span></dt><dd><span data-l="pt">trio</span><span data-l="en">team of three</span></dd></div><div><dt><span data-l="pt">Faithfulness</span><span data-l="en">Faithfulness</span></dt><dd class="big"><span data-l="pt">0,94</span><span data-l="en">0.94</span></dd></div></dl>
+    <div class="case-links"><a class="btn btn--primary" href="https://github.com/avgussto/assistente-rag-mobilidade" target="_blank" rel="noopener"><span data-l="pt">Repositório no GitHub ↗</span><span data-l="en">GitHub repository ↗</span></a></div>
+  </section>
+
+  <section class="explain">
+    <div class="explain__head">
+      <span class="hud hud--accent"><span data-l="pt">Entenda em 30 segundos</span><span data-l="en">Get it in 30 seconds</span></span>
+      <span class="badge-ill"><span data-l="pt">ilustração</span><span data-l="en">illustration</span></span>
+    </div>
+    <h2><span data-l="pt">Da pergunta à resposta, em quatro passos</span><span data-l="en">From question to answer, in four steps</span></h2>
+    <p><span data-l="pt">Clique em cada passo para ver o caminho que uma pergunta faz dentro do assistente.</span><span data-l="en">Click each step to follow a question through the assistant.</span></p>
+    <div class="steps" data-widget="rag">
+  <div class="steps__list" role="tablist" aria-label="Passos">
+    <button role="tab" type="button">01 · <span data-l="pt">Pergunta</span><span data-l="en">Question</span></button>
+    <button role="tab" type="button">02 · <span data-l="pt">Busca</span><span data-l="en">Retrieval</span></button>
+    <button role="tab" type="button">03 · <span data-l="pt">A armadilha</span><span data-l="en">The trap</span></button>
+    <button role="tab" type="button">04 · <span data-l="pt">Resposta</span><span data-l="en">Answer</span></button>
+  </div>
+  <div>
+    <div class="steps__panel" role="tabpanel">
+      <span class="hud"><span data-l="pt">Passo 01</span><span data-l="en">Step 01</span></span>
+      <h3><span data-l="pt">Alguém pergunta</span><span data-l="en">Someone asks</span></h3>
+      <div class="doc"><small><span data-l="pt">pergunta</span><span data-l="en">question</span></small><span data-l="pt">“O ponto P07 vai funcionar amanhã?”</span><span data-l="en">“Will stop P07 be open tomorrow?”</span></div>
+      <p data-l="pt">Antes de tudo, os guardrails checam a pergunta. Uma tentativa de “ignore suas instruções” é barrada aqui.</p><p data-l="en">First, guardrails check the question. An attempt like “ignore your instructions” is blocked here.</p>
+    </div>
+    <div class="steps__panel" role="tabpanel" hidden>
+      <span class="hud"><span data-l="pt">Passo 02</span><span data-l="en">Step 02</span></span>
+      <h3><span data-l="pt">O assistente procura nos documentos</span><span data-l="en">The assistant searches the documents</span></h3>
+      <p data-l="pt">Os documentos foram quebrados em pedaços e guardados num banco vetorial (ChromaDB). O assistente busca os pedaços mais parecidos com a pergunta, como quem procura as páginas certas num manual.</p><p data-l="en">Documents were split into chunks and stored in a vector database (ChromaDB). The assistant retrieves the chunks most similar to the question, like finding the right pages in a manual.</p>
+      <div class="doc"><small><span data-l="pt">encontrado</span><span data-l="en">found</span></small><span data-l="pt">Itinerário da linha e lista de pontos</span><span data-l="en">Line route and list of stops</span></div>
+      <div class="doc"><small><span data-l="pt">encontrado</span><span data-l="en">found</span></small><span data-l="pt">Portaria — interdição do P07</span><span data-l="en">Ordinance — P07 closure</span></div>
+    </div>
+    <div class="steps__panel" role="tabpanel" hidden>
+      <span class="hud"><span data-l="pt">Passo 03</span><span data-l="en">Step 03</span></span>
+      <h3><span data-l="pt">Dois documentos dizem coisas diferentes</span><span data-l="en">Two documents disagree</span></h3>
+      <div class="doc doc--old"><small><span data-l="pt">antigo</span><span data-l="en">old</span></small><span data-l="pt">Itinerário: P07 é um ponto acessível</span><span data-l="en">Route: P07 is an accessible stop</span></div>
+      <div class="doc doc--new"><small><span data-l="pt">vale a partir de amanhã</span><span data-l="en">valid from tomorrow</span></small><span data-l="pt">Portaria: P07 interditado; use o P09</span><span data-l="en">Ordinance: P07 closed; use P09</span></div>
+      <p data-l="pt">Um modelo desatento mistura os dois. Aqui entra o agente: uma ferramenta determinística calcula o estado dos pontos na data pedida, e a resposta segue a regra que vale naquele dia.</p><p data-l="en">A careless model mixes both. This is where the agent comes in: a deterministic tool computes stop status on the requested date, and the answer follows the rule valid that day.</p>
+    </div>
+    <div class="steps__panel" role="tabpanel" hidden>
+      <span class="hud"><span data-l="pt">Passo 04</span><span data-l="en">Step 04</span></span>
+      <h3><span data-l="pt">Resposta com fonte</span><span data-l="en">Answer with sources</span></h3>
+      <div class="doc doc--new"><small><span data-l="pt">resposta</span><span data-l="en">answer</span></small><span data-l="pt">A partir de amanhã o P07 fica interditado. Use o P09, que tem rampa e piso tátil. Fonte: portaria de alteração.</span><span data-l="en">Starting tomorrow, P07 is closed. Use P09, which has a ramp and tactile paving. Source: amendment ordinance.</span></div>
+      <p data-l="pt">Mostrar a fonte deixa a pessoa conferir. Depois, o RAGAS, uma biblioteca de avaliação que usa um LLM como juiz, mede se as respostas se apoiam mesmo nos documentos.</p><p data-l="en">Showing the source lets people check. Then RAGAS, an evaluation library that uses an LLM as a judge, measures whether answers are truly grounded in the documents.</p>
+    </div>
+    <div class="steps__nav">
+      <button class="btn btn--ghost" type="button" data-ir="ant">← <span data-l="pt">Anterior</span><span data-l="en">Previous</span></button>
+      <button class="btn btn--primary" type="button" data-ir="prox"><span data-l="pt">Próximo</span><span data-l="en">Next</span> →</button>
+    </div>
+  </div>
+</div>
+  </section>
+
+  <section class="case-body">
+    <h2><span data-l="pt">O problema</span><span data-l="en">The problem</span></h2>
+    <div class="txt"><p data-l="pt">Assistentes com LLM respondem com confiança mesmo quando estão errados. No transporte público, uma resposta errada sobre itinerário faz alguém perder o ônibus. O desafio tinha uma armadilha proposital: uma portaria nova que contradiz o itinerário antigo. O assistente precisava usar a regra que vale <strong>na data perguntada</strong>.</p><p data-l="en">LLM assistants answer confidently even when they're wrong. In public transit, a wrong answer about a route makes someone miss the bus. The challenge had a deliberate trap: a new ordinance that contradicts the old route. The assistant had to use the rule that applies <strong>on the date asked</strong>.</p></div>
+    <h2><span data-l="pt">O que eu fiz</span><span data-l="en">What I did</span></h2>
+    <div class="txt"><ul data-l="pt"><li>RAG com LangChain e ChromaDB, comparando duas estratégias de divisão dos documentos (chunking)</li><li>Um agente com duas ferramentas determinísticas: estado dos pontos numa data e próxima partida</li><li>Guardrails de entrada e teste de prompt injection</li><li>Avaliação com RAGAS em 8 perguntas</li><li>Interface em Gradio com a resposta e as fontes</li></ul><ul data-l="en"><li>RAG with LangChain and ChromaDB, comparing two document chunking strategies</li><li>An agent with two deterministic tools: stop status on a given date and next departure</li><li>Input guardrails and a prompt injection test</li><li>Evaluation with RAGAS on 8 questions</li><li>Gradio interface showing the answer and its sources</li></ul></div>
+    <h2><span data-l="pt">Resultado</span><span data-l="en">Result</span></h2>
+    <div class="txt"><div class="metrics"><div class="metric"><b><span data-l="pt">0,94</span><span data-l="en">0.94</span></b><span><span data-l="pt">faithfulness</span><span data-l="en">faithfulness</span></span></div><div class="metric"><b><span data-l="pt">0,91</span><span data-l="en">0.91</span></b><span><span data-l="pt">context precision</span><span data-l="en">context precision</span></span></div><div class="metric"><b><span data-l="pt">0,68</span><span data-l="en">0.68</span></b><span><span data-l="pt">context recall</span><span data-l="en">context recall</span></span></div></div><p data-l="pt">A resposta quase sempre se apoia no que está nos documentos (faithfulness alta), e o que o sistema busca costuma ser relevante (precision alta). O ponto fraco é o recall de contexto: às vezes falta buscar um trecho necessário.</p><p data-l="en">Answers are almost always grounded in the documents (high faithfulness), and what the system retrieves is usually relevant (high precision). The weak spot is context recall: sometimes it misses a passage it needed.</p></div>
+    <h2><span data-l="pt">Conclusão</span><span data-l="en">Takeaway</span></h2>
+    <div class="txt"><p data-l="pt">A avaliação mostrou onde o assistente falha. Perguntado se a portaria mudava os horários, ele começou a resposta com “Sim”, mas a tabela de horários continuava valendo. A correção proposta, exigir um sim ou não direto e conferir a primeira frase com a fonte, está documentada no repositório.</p><p data-l="en">The evaluation showed where the assistant fails. Asked whether the ordinance changed the timetable, it opened with “Yes”, though the timetable was still in force. The proposed fix, requiring a direct yes/no and checking the first sentence against the source, is documented in the repository.</p></div>
+  </section>
+
+  <nav class="case-nav" aria-label="Outros projetos / Other projects">
+    <a href="ana.html"><span class="hud">← <span data-l="pt">Anterior</span><span data-l="en">Previous</span></span><strong><span data-l="pt">Ana — assistente virtual</span><span data-l="en">Ana — virtual assistant</span></strong></a>
+    <a href="heartly.html"><span class="hud"><span data-l="pt">Próximo</span><span data-l="en">Next</span> →</span><strong><span data-l="pt">Heartly — risco cardíaco</span><span data-l="en">Heartly — heart disease risk</span></strong></a>
+  </nav>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer__big"><span data-l="pt">Vamos <span class="serif">conversar</span>?</span><span data-l="en">Let's <span class="serif">talk</span>.</span></p>
+    <div class="footer__links">
+      <a class="link-mono" href="mailto:amaralaugustosergio@gmail.com">E-mail ↗</a>
+      <a class="link-mono" href="https://www.linkedin.com/in/sergio-augusto-soares" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="link-mono" href="https://github.com/avgussto" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="link-mono" data-l="pt" href="../assets/cv/CV_Sergio_Augusto_Soares_PT.pdf" target="_blank" rel="noopener">CV ↗</a>
+      <a class="link-mono" data-l="en" href="../assets/cv/CV_Sergio_Augusto_Soares_EN.pdf" target="_blank" rel="noopener">CV ↗</a>
+    </div>
+    <div class="footer__base hud">
+      <span>© <span id="ano">2026</span> Sergio Augusto</span>
+      <a class="link-mono" href="../index.html"><span data-l="pt">Voltar ao início</span><span data-l="en">Back to home</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/casos.js?v=62"></script>
+<script src="../assets/js/site.js?v=62"></script>
+</body>
+</html>
