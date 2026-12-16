@@ -55,24 +55,21 @@ Todo texto existe duas vezes: `<span data-l="pt">…</span><span data-l="en">…
 4. No `index.html`, seção Projetos, copie um `<li>` da lista de perguntas (antes do rótulo “Por diversão” se for de ciência de dados, depois se for por diversão) e renumere: troque a pergunta, o número e o rótulo, a frase, o link do caso e o `data-demo`.
 5. Escreva a demo em `assets/js/projetos.js` (`DEMO.<nome> = function (el) {…}`), no mesmo estilo das outras: pequena, com um controle só, e marcada como ilustração quando os dados forem inventados.
 
-## Publicar no GitHub Pages (de uma rede que acesse o GitHub)
+## Publicação
 
-1. Crie no GitHub um repositório público chamado **`avgussto.github.io`**.
-2. Envie o **conteúdo** da pasta `site/` para a raiz do repositório (o `index.html` precisa ficar na raiz):
+O site está no ar em **https://avgussto.github.io**, servido pelo GitHub Pages a partir do repositório [`avgussto/avgussto.github.io`](https://github.com/avgussto/avgussto.github.io) (branch `main`, raiz). Esta pasta `site/` é o próprio repositório.
 
-   ```powershell
-   cd C:\Users\SERGIO\Desktop\portfolio\site
-   git init
-   git add .
-   git commit -m "Primeira versão do portfólio"
-   git branch -M main
-   git remote add origin https://github.com/avgussto/avgussto.github.io.git
-   git push -u origin main
-   ```
+Para atualizar, de uma rede que acesse o GitHub:
 
-3. No repositório: **Settings → Pages → Build and deployment → Source: Deploy from a branch → `main` / `(root)`**.
-4. Em 1–2 minutos o site sai em https://avgussto.github.io.
+```powershell
+cd C:\Users\SERGIO\Desktop\portfolio\site
+git add .
+git commit -m "Descreva a mudança"
+git push
+```
 
-Se preferir publicar como subpasta (`avgussto.github.io/portfolio`), tudo funciona igual porque os caminhos são relativos; só troque as URLs absolutas das tags `og:url` e `og:image` em cada HTML.
+Em 1–2 minutos a versão nova sai no ar. Lembre de subir o `?v=` dos CSS/JS alterados (ver "Cache do navegador").
 
-Depois de publicar, vale testar a prévia do link no [Post Inspector do LinkedIn](https://www.linkedin.com/post-inspector/).
+### Prévia do link
+
+A imagem que aparece ao compartilhar o link é `assets/img/og.jpg`, gerada por `../imagens/og.py` a partir de `og.html` (que não vai para o repositório). Ao trocar a imagem, suba o `?v=` do `og:image` no `index.html` para o LinkedIn e o WhatsApp buscarem a nova. Para conferir, use o [Post Inspector do LinkedIn](https://www.linkedin.com/post-inspector/).
